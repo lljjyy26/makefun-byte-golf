@@ -1,0 +1,1 @@
+import f from'fs';f.writeSync(1,`${f.readFileSync(0)}`.replace(/.*/g,s=>[...s].reverse().join``))
